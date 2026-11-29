@@ -127,9 +127,16 @@ en *Ajustes → Color* y toca un nivel de la leyenda del mapa.
 **Código.** `lib/core/palette.dart` (paletas), `lib/core/patterns.dart` (tramas),
 `lib/features/bookings/month_calendar.dart` y `day_status.dart`, `lib/features/progress/`.
 
+## Descargar
+
+El APK listo para instalar está en la última
+[release](https://github.com/miguel2574/lsync-retospersona/releases/latest): descarga
+`lsync.apk` en un móvil Android e instálalo (hay que permitir instalar apps de orígenes
+desconocidos). Funciona en móviles con procesador ARM de 64 bits, que son casi todos.
+
 ## Cómo ejecutarla
 
-No hace falta instalar Flutter: todo se ejecuta en Docker (imagen
+Para compilarla tú mismo no hace falta instalar Flutter: todo se ejecuta en Docker (imagen
 `ghcr.io/cirruslabs/flutter:stable`). Necesitas Docker Desktop, Git Bash (en Windows) y un móvil
 Android o un emulador. Los comandos se lanzan desde `mobile/`.
 
